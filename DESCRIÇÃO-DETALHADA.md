@@ -1,7 +1,7 @@
 
 <br> 
 
-## FUNCIONALIDADES
+## Funcionalidades
 -  Sistema de Busca e pesquisa.
 -  Inclusão de categoria.
 -  Favoritos.
@@ -10,7 +10,7 @@
 
 <br><br> 
 
-## RECURSOS 
+## Recursos
 > PESQUISAS EXTERNAS; 
 >
 > SITES QUE DIVULGUEM EVENTOS;
