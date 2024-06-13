@@ -20,12 +20,11 @@ Nessa tela, haverá dois botões: um para comprar o ingresso do evento e outro p
 Nessa tela, o usuário pode ter acesso a lista de seus eventos favoritados, onde, se há algum interesse em algum dos eventos propostos, o mesmo poderá salvá-lo para vizualizar.
 
 ***
-## Tela Inicial " 
+## Tela Inicial  
 
 Além disso, na tela inicial, haverá dois ícones de navegação: uma "casa", que leva de volta à tela inicial, e uma "estrela", que leva aos favoritos. O usuário pode acessar a tela de favoritos para visualizar ou remover os eventos favoritados.
 
 
-### Tela estática
 
 ***
 ## Tela de Configuração de Usuário 
