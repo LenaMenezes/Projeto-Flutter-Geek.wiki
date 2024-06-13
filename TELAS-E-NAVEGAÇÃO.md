@@ -7,7 +7,7 @@ Nosso aplicativo inicia com uma tela de apresentação, na qual tem por finalida
 ***
 ## Tela Inicial
 
-Na tela inicial, o usuário encontrará várias imagens divididas igualmente, cada uma correspondendo a eventos de games e animes que estão acontecendo em São Paulo. Ao clicar em uma dessas imagens, o usuário será direcionado para uma tela com os detalhes do evento, incluindo uma foto, nome, endereço e descrição.
+Na tela inicial, o usuário encontrará várias imagens divididas igualmente, cada uma correspondendo a eventos de games e animes que estão acontecendo em São Paulo. Ao clicar em uma dessas imagens, o usuário será direcionado para uma tela com os detalhes do evento, incluindo uma foto, nome, endereço e descrição. Além disso, na tela inicial, haverá dois ícones de navegação: uma "casa", que leva de volta à tela inicial, e um "coração", que leva aos favoritos. O usuário pode acessar a tela de favoritos para visualizar ou remover os eventos favoritados.
 
 ***
 ## Tela de Detalhes 
@@ -20,9 +20,9 @@ Nessa tela, haverá dois botões: um para comprar o ingresso do evento e outro p
 Nessa tela, o usuário pode ter acesso a lista de seus eventos favoritados, onde, se há algum interesse em algum dos eventos propostos, o mesmo poderá salvá-lo para vizualizar.
 
 ***
-## Tela Inicial  
+## Tela Inicial (menu hambúrguer)  
 
-Além disso, na tela inicial, haverá dois ícones de navegação: uma "casa", que leva de volta à tela inicial, e uma "estrela", que leva aos favoritos. O usuário pode acessar a tela de favoritos para visualizar ou remover os eventos favoritados.
+O menu hambúrguer em desenvolvimento, irá conter duas partes. A primeira "Saiba mais", falará sobre a importância dos eventos para a comunidade geek. 
 
 
 
